@@ -1,15 +1,14 @@
-"use client";
-
 import { motion } from "framer-motion";
 import { ArrowRight, GraduationCap, Play, Sparkles } from "lucide-react";
 
 import { navItems, stats } from "@/lib/site-data";
+import Header from "../ui/Header";
 
 export function HeroSection() {
   return (
     <section className="relative isolate overflow-hidden pb-12 pt-5 sm:pb-16 sm:pt-6">
       <div className="container-shell">
-        <header className="glass-panel flex items-center justify-between rounded-full px-4 py-3 sm:px-6">
+        {/* <header className="glass-panel flex items-center justify-between rounded-full px-4 py-3 sm:px-6">
           <a href="#" className="flex items-center gap-3">
             <div className="flex h-10 w-10 items-center justify-center rounded-2xl bg-slate-950 text-white">
               <GraduationCap className="h-5 w-5" />
@@ -35,7 +34,8 @@ export function HeroSection() {
             Explore
             <ArrowRight className="h-4 w-4" />
           </a>
-        </header>
+        </header> */}
+        <Header/>
 
         <div className="relative mt-6 grid gap-8 lg:mt-10 lg:grid-cols-[1.08fr_0.92fr] lg:items-center">
           <motion.div

@@ -3,11 +3,12 @@ import { Link } from "react-router-dom";
 
 import LoginCard from "../components/auth/LoginCard";
 import DashboardPreview from "../components/auth/DashboardPreview";
+import Header from "@/components/ui/Header";
 
 export default function LoginPage() {
   return (
     <main className="relative min-h-screen overflow-hidden bg-gradient-to-br from-slate-50 via-sky-50 to-blue-100">
-
+      <Header/>
       {/* Background Blur */}
 
       <div className="absolute -left-32 top-20 h-96 w-96 rounded-full bg-sky-300/30 blur-3xl" />
@@ -16,11 +17,7 @@ export default function LoginPage() {
 
       {/* Header */}
 
-      <header className="relative z-10 flex items-center justify-between px-8 py-6">
-
-        <h1 className="text-2xl font-bold text-slate-900">
-          CollegeConnect
-        </h1>
+      <div className="relative z-10 flex items-center justify-between px-8 py-6">
 
         <Link
           to="/"
@@ -30,7 +27,7 @@ export default function LoginPage() {
           Back to Home
         </Link>
 
-      </header>
+      </div>
 
       {/* Content */}
 
@@ -44,9 +41,9 @@ export default function LoginPage() {
 
         {/* Right */}
 
-        <div className="hidden flex-1 lg:block">
+        {/* <div className="hidden flex-1 lg:block">
           <DashboardPreview />
-        </div>
+        </div> */}
 
       </section>
 
