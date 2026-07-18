@@ -6,6 +6,7 @@ import Card from "../ui/Card";
 import Checkbox from "../ui/Checkbox";
 import Divider from "../ui/Divider";
 import Input from "../ui/Input";
+import { authService } from "@/services/auth.service";
 
 export default function LoginCard() {
   const [showPassword, setShowPassword] = useState(false);
@@ -41,6 +42,7 @@ export default function LoginCard() {
         variant="secondary"
         fullWidth
         className="mb-6"
+        onClick={() => authService.loginWithGoogle()}
       >
         Continue with Google
       </Button>

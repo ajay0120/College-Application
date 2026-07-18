@@ -1,22 +1,10 @@
-import { BrowserRouter, Routes, Route } from "react-router-dom";
-
-import LandingPage from "./pages/public/LandingPage";
-import LoginPage from "./pages/public/LoginPage";
+import { AuthProvider } from "./context/AuthContext";
+import AppRoutes from "./routes/AppRoutes";
 
 export default function App() {
   return (
-    <BrowserRouter>
-      <Routes>
-        <Route
-          path="/"
-          element={<LandingPage />}
-        />
-
-        <Route
-          path="/login"
-          element={<LoginPage />}
-        />
-      </Routes>
-    </BrowserRouter>
+    <AuthProvider>
+      <AppRoutes />
+    </AuthProvider>
   );
 }
