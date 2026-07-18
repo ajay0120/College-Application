@@ -1,23 +1,22 @@
-import { Footer } from "@/components/layout/footer";
-import { FeaturesSection } from "@/components/sections/features-section";
-import { HeroSection } from "@/components/sections/hero-section";
-import { HowItWorksSection } from "@/components/sections/how-it-works-section";
-import { StatsSection } from "@/components/sections/stats-section";
-import { TestimonialsSection } from "@/components/sections/testimonials-section";
-import { UpcomingEventsSection } from "@/components/sections/upcoming-events-section";
+import { BrowserRouter, Routes, Route } from "react-router-dom";
 
-function App() {
+import LandingPage from "./pages/LandingPage";
+import LoginPage from "./pages/LoginPage";
+
+export default function App() {
   return (
-    <main className="overflow-x-hidden">
-      <HeroSection />
-      <StatsSection />
-      <FeaturesSection />
-      <HowItWorksSection />
-      <UpcomingEventsSection />
-      <TestimonialsSection />
-      <Footer />
-    </main>
+    <BrowserRouter>
+      <Routes>
+        <Route
+          path="/"
+          element={<LandingPage />}
+        />
+
+        <Route
+          path="/login"
+          element={<LoginPage />}
+        />
+      </Routes>
+    </BrowserRouter>
   );
 }
-
-export default App;
