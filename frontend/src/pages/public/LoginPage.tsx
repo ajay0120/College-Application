@@ -1,8 +1,8 @@
 import { ArrowLeft } from "lucide-react";
 import { Link } from "react-router-dom";
 
-import LoginCard from "../components/auth/LoginCard";
-import DashboardPreview from "../components/auth/DashboardPreview";
+import LoginCard from "../../components/auth/LoginCard";
+import DashboardPreview from "../../components/auth/DashboardPreview";
 import Header from "@/components/ui/Header";
 
 export default function LoginPage() {
