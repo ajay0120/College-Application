@@ -49,12 +49,7 @@ export const handleGoogleCallback = (req: Request, res: Response, next: NextFunc
       maxAge: 7 * 24 * 60 * 60 * 1000,
     });
 
-    return res.status(200).json({
-      success: true,
-      message: 'Authentication successful',
-      token,
-      user: sanitizeUser(user),
-    });
+    return res.redirect(`${process.env.FRONTEND_URL}/auth/success`);
   })(req, res, next);
 };
 
