@@ -1,18 +1,18 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 
 import Landing from "./pages/Landing";
-// import Login from "./pages/Login";
-// import Interviews from "./pages/Interviews";
-// import Dashboard from "./pages/Dashboard";
+import Login from "./pages/Login";
+import Interviews from "./pages/Interviews";
+import Dashboard from "./pages/Dashboard";
 
 function App() {
   return (
     <BrowserRouter>
       <Routes>
         <Route path="/" element={<Landing />} />
-        {/* <Route path="/login" element={<Login />} />
-        <Route path="/interviews" element={<Interviews />} />
-        <Route path="/dashboard" element={<Dashboard />} /> */}
+        <Route path="/login" element={<Login/>} />
+        <Route path="/interviews" element={<Interviews/>} />
+        <Route path="/dashboard" element={<Dashboard/>} />
       </Routes>
     </BrowserRouter>
   );
